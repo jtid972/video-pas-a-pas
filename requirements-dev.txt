@@ -1,4 +1,4 @@
 pytest==9.2.0
-httpx==0.28.1
-ruff==0.17.4
-pypdf==7.0.0   # tests : vérifier le contenu du PDF produit
+httpx==0.29.0
+ruff==0.17.6
+pypdf==7.2.0   # tests : vérifier le contenu du PDF produit
